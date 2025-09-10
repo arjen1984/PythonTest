@@ -3,9 +3,7 @@ import json
 from git import Repo
 import getpass
 
-print('test')
 
-print(getpass.getuser())
 
 def gitPushTestFile():
     repo = Repo("C:/users/arjenvanhoeve/source/repos/PythonTest")
@@ -22,3 +20,8 @@ def gitPushTestFile():
 
     # Push
     origin.push()
+
+print('test')
+
+print(getpass.getuser())
+gitPushTestFile()
